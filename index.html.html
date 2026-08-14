@@ -1,0 +1,82 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Satisfy&display=swap" rel="default">
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+    } @font-face {
+        font-family: Candara;
+        src: url("Candara.ttf");
+    } h1 {
+        font: 48pt/1.4em Satisfy;
+        text-align: center;
+        text-shadow: 1px 2px 3px rgba(0,176,173,1.00);
+        margin: 24px 0;
+    } #textbox {
+        width: 1024px;
+        height: 928px;
+        margin: 0 auto;
+        background: whitesmoke;
+        box-shadow: 2px 3px 6px gainsboro;
+        border: 1px solid gainsboro;
+		display: flex;
+		justify-content: center;
+		align-items: flex-start;
+    } figure {
+        margin: 40px;
+    } img, .zoom {
+        width: 200px;
+        height: 200px;
+        border: 1px solid #36AF36;
+        box-shadow: 2px 3px 6px gray;
+        transition: transform 0.5s;
+    } figcaption {
+        font: 12pt/1.4em Candara;
+        margin-top: 3px;
+    } .zoom {
+    
+        background-size: 100%;
+        background-position: center;
+    } img:hover {
+        transform: scale(1.03);
+        transition: transform 0.5s;
+    } .zoom:hover {
+        background-size: 105%;
+        transition: background-size 0.5s;
+    }
+</style>
+</head>
+
+<body>
+    <h1>Portfolio</h1>
+    <div id="textbox">
+        <!-- Portfolio photos -->
+        <figure>
+			<a href="makingPancakeRecipe.jpg" />
+            <img src="thumb-jake.jpg" />
+            <figcaption>
+            Bacon Pancake Recipe Illustration Page
+            </figcaption>
+        </figure>
+		<figure>
+			<a href="tattooPreview.jpg" />
+            <img src="thumb-creature.jpg" />
+            <figcaption>
+            Jackelope Tattoo Design
+            </figcaption>
+        </figure>
+		<figure>
+			<a href="allInked.jpg" />
+            <img src="thumb-inked.jpg" />
+            <figcaption>
+            All Inked 2025 Portfolio Review Submission
+            </figcaption>
+        </figure>
+    </div>
+	
+</body>
+</html>
